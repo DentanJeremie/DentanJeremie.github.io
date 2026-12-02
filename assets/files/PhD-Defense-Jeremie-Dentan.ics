@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PhD Defense//Jérémie Dentan 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:STANDARD
+DTSTART:19701025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:phd-defense-dentan-20270118@polytechnique.edu
+DTSTAMP:20251202T120000Z
+DTSTART;TZID=Europe/Paris:20270118T150000
+DTEND;TZID=Europe/Paris:20270118T180000
+SUMMARY:PhD Defense — Jérémie Dentan
+DESCRIPTION:PhD defense of Jérémie Dentan\, entitled « Measuring and Imp
+ roving the Trustworthiness of Language Models: Privacy\, Reliability and
+ Robustness ».\n\nThe defense will be followed by a buffet. Please confirm
+  attendance before January 13th\, 2027\, by email to jeremie.dentan@polyt
+ echnique.edu.
+LOCATION:Gilles Kahn room\, Turing Building\, 1 rue Honoré d'Esti
+ enne d'Orves\, 91120 Palaiseau\, France
+GEO:48.711300;2.219500
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
