@@ -1,5 +1,5 @@
 ---
-permalink: /phd_invite/
+permalink: /invite/
 title: "PhD Defense — Jérémie Dentan"
 excerpt: "Add the PhD defense of Jérémie Dentan to your calendar."
 author_profile: false
