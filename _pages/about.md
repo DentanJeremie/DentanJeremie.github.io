@@ -19,11 +19,11 @@ redirect_from:
 
 Hi, I'm Jérémie 👋
 
-I'm a PhD candidate in ML security and privacy at École Polytechnique Paris, supervised by [Prof. Sonia Vanier](https://www.linkedin.com/in/sonia-vanier-31657061/) and [Prof. Davide Buscaldi](https://sites.google.com/site/davidebuscaldi/). I also collaborate with Crédit Agricole as part of the "Responsible and Trustworthy AI" partnership with École Polytechnique.
+I'm a PhD candidate in ML security and privacy at École polytechnique Paris, supervised by [Prof. Sonia Vanier](https://www.linkedin.com/in/sonia-vanier-31657061/) and [Prof. Davide Buscaldi](https://sites.google.com/site/davidebuscaldi/). I also collaborate with Crédit Agricole as part of the "Responsible and Trustworthy AI" partnership with École polytechnique.
 
 My research focuses on security and privacy in machine learning, with a particular interest in the robustness of Large Language Models against privacy attacks. I have developed [new adversarial attacks](https://www.usenix.org/conference/usenixsecurity24/presentation/dentan) to reconstruct training data from multimodal models, designed [an auditing method](https://arxiv.org/abs/2409.18858) to predict LLM memorization in classification settings, and proposed [a new taxonomy of memorization](https://arxiv.org/abs/2508.02573) that aligns with attention mechanisms and enables fine-grained localization. I am currently working on new techniques for uncertainty quantification in LLM outputs, and I published [a new benchmark on that topic](https://arxiv.org/abs/2511.17081).
 
-I grew up near Aix-en-Provence, France, and followed the French engineering curriculum, including two years of "classe préparatoire" at [Sainte Geneviève](https://www.bginette.com) in Versailles. I then joined the engineering program at [École Polytechnique](https://programmes.polytechnique.edu/en/ingenieur-polytechnicien-program/ingenieur-polytechnicien-program), graduating in 2022. I also graduated from [ENS Paris-Saclay "MVA" Master](https://www.master-mva.com) in 2023, specializing in Mathematics, Vision, and Learning. I started my PhD at École Polytechnique Paris in 2023.
+I grew up near Aix-en-Provence, France, and followed the French engineering curriculum, including two years of "classe préparatoire" at [Sainte Geneviève](https://www.bginette.com) in Versailles. I then joined the engineering program at [École polytechnique](https://programmes.polytechnique.edu/en/ingenieur-polytechnicien-program/ingenieur-polytechnicien-program), graduating in 2022. I also graduated from [ENS Paris-Saclay "MVA" Master](https://www.master-mva.com) in 2023, specializing in Mathematics, Vision, and Learning. I started my PhD at École polytechnique Paris in 2023.
 
 📄 [Download my CV (PDF)](assets/files/JDentan_resume.pdf)
 
@@ -159,7 +159,7 @@ Mathis Le Bail, **Jérémie Dentan**, Davide Buscaldi, Sonia Vanier
 
 # 📖 Educations
 - *2022-2023*, Master of Science in Mathematics, Vision, Learning (MVA). ENS Paris-Saclay, Gif-sur-Yvette, France.
-- *2019-2022*, Master of Engineering in Applied Mathematics and Computer Science. École Polytechnique, Palaiseau, France. 
+- *2019-2022*, Master of Engineering in Applied Mathematics and Computer Science. École polytechnique, Palaiseau, France. 
 - *2017-2019*, Classe préparatoire MPSI/MP*. Lycée Privé Ste Geneviève, Versailles, France. 
 
 # 💻 Internships

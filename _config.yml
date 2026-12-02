@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Jérémie Dentan"
   avatar           : "images/profile.jpg"
-  bio              : "École Polytechnique"
+  bio              : "École polytechnique"
   location         : "Paris, France"
   employer         :
   pubmed           : 
