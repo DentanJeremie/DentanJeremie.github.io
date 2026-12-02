@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhD Defense — Jérémie Dentan</title>
+  <meta name="description" content="Add the PhD defense of Jérémie Dentan to your calendar.">
+  <style>
+    :root {
+      --ink: #222;
+      --muted: #666;
+      --accent: #2f7de1;
+      --border: #e3e6ea;
+      --bg: #f7f8fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      max-width: 34rem;
+      width: 100%;
+      padding: 2.5rem 2rem;
+      height: fit-content;
+    }
+    h1 {
+      font-size: 1.4rem;
+      line-height: 1.3;
+      margin: 0 0 0.25rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-style: italic;
+      margin: 0 0 1.5rem;
+    }
+    dl {
+      margin: 0 0 2rem;
+      border-top: 1px solid var(--border);
+    }
+    dt {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-top: 1rem;
+    }
+    dd {
+      margin: 0.15rem 0 0;
+    }
+    .btn {
+      display: block;
+      text-align: center;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      padding: 0.9rem 1.5rem;
+      border-radius: 8px;
+    }
+    .btn:hover { background: #2565b8; }
+    .alt {
+      text-align: center;
+      margin: 1rem 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .alt a { color: var(--accent); }
+    .note {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+    .who {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .who a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>PhD Defense — Jérémie Dentan</h1>
+    <p class="subtitle">«&nbsp;Measuring and Improving the Trustworthiness of Language Models:
+      Privacy, Reliability and Robustness&nbsp;»</p>
+
+    <dl>
+      <dt>Date &amp; time</dt>
+      <dd>Sunday, January 18<sup>th</sup> 2027, 15:00–18:00 (Paris time)</dd>
+      <dt>Location</dt>
+      <dd>Gilles Kahn room, Turing Building,<br>
+          École Polytechnique, 1 rue Honoré d'Estienne d'Orves, 91120 Palaiseau</dd>
+    </dl>
+
+    <a class="btn" id="ics-link"
+       href="/assets/files/PhD-Defense-Jeremie-Dentan.ics"
+       download="PhD-Defense-Jeremie-Dentan.ics">
+      Add to calendar (.ics)
+    </a>
+    <p class="alt">or <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=PhD%20Defense%20%E2%80%94%20J%C3%A9r%C3%A9mie%20Dentan&amp;dates=20270118T140000Z/20270118T170000Z&amp;details=PhD%20defense%20of%20J%C3%A9r%C3%A9mie%20Dentan%2C%20followed%20by%20a%20buffet.%20Please%20confirm%20attendance%20before%20January%2013th%2C%202027%2C%20by%20email%20to%20jeremie.dentan%40polytechnique.edu.&amp;location=Gilles%20Kahn%20room%2C%20Turing%20Building%2C%201%20rue%20Honor%C3%A9%20d%27Estienne%20d%27Orves%2C%2091120%20Palaiseau%2C%20France" target="_blank" rel="noopener">add it to Google Calendar</a></p>
+
+    <p class="note">The button downloads a calendar file (<code>.ics</code>). Open it and choose
+      “Add All” to add the event to your calendar once — it does not create a subscription.</p>
+
+    <p class="who"><a href="/">Jérémie Dentan — PhD candidate, École Polytechnique</a></p>
+  </main>
+
+  <script>
+    (function () {
+      var link = document.getElementById('ics-link');
+      if (!link || 'download' in HTMLAnchorElement.prototype) return;
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        fetch(link.href)
+          .then(function (r) { return r.blob(); })
+          .then(function (blob) {
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = link.getAttribute('download');
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+          });
+      });
+    })();
+  </script>
+</body>
+</html>
